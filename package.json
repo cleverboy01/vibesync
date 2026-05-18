@@ -1,0 +1,24 @@
+{
+  "name": "vibesync",
+  "version": "1.0.0",
+  "description": "Real-time AI Developer Experience (DX) and Codebase Blueprint Syncer for Vibe Coders.",
+  "main": "vibesync.js",
+  "type": "commonjs",
+  "bin": {
+    "vibesync": "./vibesync.js"
+  },
+  "scripts": {
+    "start": "node vibesync.js"
+  },
+  "keywords": [
+    "vibe-coding",
+    "ddx",
+    "developer-experience",
+    "ai",
+    "copilot",
+    "cursor",
+    "sync"
+  ],
+  "author": "Antigravity",
+  "license": "MIT"
+}
